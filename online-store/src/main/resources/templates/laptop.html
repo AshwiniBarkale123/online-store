@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Laptop</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+
+<body>
+
+<div class="product-box">
+
+    <h1>Laptop</h1>
+
+    <img th:src="@{/images/laptop.jpg}" class="product-image">
+
+    <p>High-performance laptop.</p>
+
+    <h2>₹55,000</h2>
+
+    <a href="/cart?product=laptop">
+        <button>Add to Cart</button>
+    </a>
+
+    <a href="/success">
+        <button>Buy Now</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>

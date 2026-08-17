@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Order Successful</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="cart-box">
+
+    <h1>Order Successful!</h1>
+
+    <p>Your order has been placed successfully.</p>
+
+    <h2>Ordered Products</h2>
+
+    <div th:each="item : ${cart}" class="cart-item">
+
+        <p th:text="${item}"></p>
+
+    </div>
+
+    <br>
+
+    <a href="/">
+        <button>Continue Shopping</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>

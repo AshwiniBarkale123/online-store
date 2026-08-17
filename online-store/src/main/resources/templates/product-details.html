@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Product Details</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+    <style>
+        .product-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .product-buttons form {
+            margin: 0;
+            padding: 0;
+        }
+
+        .product-buttons button {
+            margin: 0;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="product-box">
+
+    <h1 th:text="${id == 1 ? 'Laptop' :
+                  id == 2 ? 'Phone' :
+                  id == 3 ? 'Watch' :
+                  'Headphones'}">
+    </h1>
+
+    <img th:src="@{/images/laptop.jpg}" class="product-image">
+
+    <p>High-performance laptop.</p>
+
+    <h2>₹55,000</h2>
+
+    <div class="product-buttons">
+
+        <form action="/cart" method="get">
+            <button class="cart-btn" type="submit">
+                Add to Cart
+            </button>
+        </form>
+
+        <form action="/success" method="get">
+            <button class="buy-btn" type="submit">
+                Buy Now
+            </button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

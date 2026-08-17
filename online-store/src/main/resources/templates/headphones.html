@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Headphones</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="product-box">
+
+    <h1>Headphones</h1>
+
+    <img th:src="@{/images/headphones.jpg}" class="product-image">
+
+    <p>Wireless headphones with high-quality sound.</p>
+
+    <h2>₹5,000</h2>
+
+    <a href="/cart?product=headphones">
+        <button>Add to Cart</button>
+    </a>
+
+    <a href="/success">
+        <button>Buy Now</button>
+    </a>
+
+</div>
+
+</body>
+</html>

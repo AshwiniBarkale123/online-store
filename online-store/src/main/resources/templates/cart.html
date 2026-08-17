@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>My Cart</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="cart-box">
+
+    <h1>My Cart</h1>
+
+    <div th:each="item : ${cart}" class="cart-item">
+
+        <p th:text="${item}"></p>
+
+    </div>
+
+    <br>
+
+    <a href="/success">
+        <button>Place Order</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>

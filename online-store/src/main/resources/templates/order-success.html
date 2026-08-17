@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Order Successful</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+    <style>
+        .order-buttons {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .order-buttons a {
+            text-decoration: none !important;
+            border: none !important;
+            margin: 0 8px !important;
+            display: inline-block;
+        }
+
+        .order-buttons button {
+            margin: 0 !important;
+            border: 1px solid #888;
+            padding: 5px 12px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="order-box">
+
+    <h1>✅ Order Placed Successfully!</h1>
+
+    <p>Thank you for shopping with us.</p>
+
+    <h2>Ordered Products</h2>
+
+    <div th:each="item : ${cart}" class="cart-item">
+
+        <p th:text="${item}"></p>
+
+    </div>
+
+    <div class="order-buttons">
+
+        <a href="/orders">
+            <button type="button">View Previous Orders</button>
+        </a>
+
+        <a href="/">
+            <button type="button">Continue Shopping</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

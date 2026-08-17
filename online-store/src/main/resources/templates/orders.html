@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Previous Orders</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="order-box">
+
+    <h1>Previous Orders</h1>
+
+    <div th:if="${#lists.isEmpty(previousOrders)}">
+        <p>No previous orders.</p>
+    </div>
+
+    <div th:each="item : ${previousOrders}" class="order-item">
+        <p th:text="${item}"></p>
+    </div>
+
+</div>
+
+</body>
+</html>
